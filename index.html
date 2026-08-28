@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Quiz de Conhecimentos Gerais</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div id="tela-menu">
+    <h1>Quiz de Conhecimentos GERAIS!</h1>
+    <button id="btn-iniciar">Começar Quiz</button>
+</div>
+
+<div id="tela-jogo" style="display: none;">
+    <div id="tempo" style="font-size: 24px; font-weight: bold; margin-bottom: 10px;">10</div>
+    
+    <div id="saldo-geral" style="font-size: 22px; font-weight: bold; color: #00ff00; margin-bottom: 10px;">Score Geral: 0</div>
+
+    <div id="acertos" style="font-size: 20px; margin-bottom: 20px;">Acertos: 0</div>
+    <div id="erros" style="font-size: 20px; margin-bottom: 5px;">Erros: 0</div>
+    <div id="em-branco" style="font-size: 20px; margin-bottom: 20px;">Em branco: 0</div>
+
+    <div id="feedback" style="font-size: 22px; font-weight: bold; color: #ffbc00; margin-bottom: 15px;"></div>
+
+    <h2 id="pergunta">PERGUNTA</h2>
+    <button id="btn-a">A</button>
+    <button id="btn-b">B</button>
+    <button id="btn-c">C</button>
+</div>
+
+<div id="tela-final" style="display: none;">
+    <h1 id="status-final">FIM DO QUIZ!</h1>
+    <p id="mensagem-final" style="font-size: 20px; font-weight: bold;"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+
+</html>
